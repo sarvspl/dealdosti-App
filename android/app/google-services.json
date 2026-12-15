@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "122816142321",
+    "project_id": "dealdosti-45280",
+    "storage_bucket": "dealdosti-45280.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:122816142321:android:777909fa81b9064e1d0250",
+        "android_client_info": {
+          "package_name": "com.example.dosti_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2kJyKrXrUcvbjl8ZdHlhL9nnX2wTuwjY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
